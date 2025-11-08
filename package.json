@@ -1,0 +1,30 @@
+{
+  "name": "dport-scraper",
+  "version": "2.0.0",
+  "description": "Web scraper for DPORT using Puppeteer with React frontend",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "cli": "node scraper.js",
+    "server": "node server.js",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "scraper",
+    "puppeteer",
+    "dport",
+    "express",
+    "react"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer": "^22.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
+
